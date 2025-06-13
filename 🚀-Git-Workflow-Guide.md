@@ -70,7 +70,7 @@
 
 ## ✅ 추가 권장 사항
 
-- 커밋 메시지는 [커밋 컨벤션](../commit-convention.md)에 따라 작성해주세요.
+- 커밋 메시지는 [커밋 컨벤션](https://github.com/Developer-Groo/Mobble-Server/wiki/%F0%9F%93%91-Commit-Convention)에 따라 작성해주세요.
 
 - PR 생성 시에는 [PR 템플릿](../pull_request_template.md)을 사용해 변경 사항을 명확하게 정리합니다.
 
