@@ -1,1 +1,4 @@
-Welcome to the Mobble-Server wiki!
+### Welcome to the Mobble-Server wiki!
+
+- [📑 Code Convention](📑-Code-Convention)
+
