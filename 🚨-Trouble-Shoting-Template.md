@@ -66,3 +66,5 @@ aws deploy update-deployment-group \
 - [참고한 외부 문서 또는 블로그](https://example.com)
 
 <br>
+
+**Optional 섹션은 불필요하다면 작성하지 않아도 됩니다.**
