@@ -36,26 +36,35 @@ public class User {
 
 <br>
 
-## ✅ 정적 팩토리 메서드 사용
+### Entity 커스텀 생성자
 
-### Custom 생성자는 `toEntity()` 네이밍 사용
-- `private` 생성자 + `toEntity()` 정적 메서드로 객체 생성
+- **정적 팩토리 메서드 + 빌더 패턴**
+- Custom 생성자는 `create[Entity이름]()` 네이밍 사용
+- 외부에서는 정적 팩토리 메서드만 사용하도록 유도 (필수값 누락, 잘못된 조합 등을 방지)
+- 내부에서는 빌더 패턴 사용 (가독성과 확장성 확보)
+- `@Builder(access = AccessLevel.PRIVATE)` 사용으로 외부에서 빌더 패턴 사용 금지 강제
 - **생성자 직접 호출 금지**
 
 ```java
+@NoArgsConstructor(access = AccessLevel.PROTECTED)
+@Getter
 @Entity
 public class Post {
 
     private final String title;
     private final String content;
-
+    
+    @Builder(access = AccessLevel.PRIVATE)
     private Post(String title, String content) {
         this.title = title;
         this.content = content;
     }
 
-    public static Post toEntity(String title, String content) {
-        return new Post(title, content);
+    public static Post createPost(String title, String content) {
+        return Post.builder()
+            .title(title)
+            .content(content)
+            .build(); 
     }
 }
 ```
@@ -65,14 +74,24 @@ public class Post {
 ## ✅ DTO 설계
 
 ### DTO는 `record` 사용
-- DTO는 `record`를 기본 구조로 사용하며, 생성은 `toDto()`로 정의
+- DTO는 `record`를 기본 구조로 사용하며, 생성은 `toDto()`, `toEntity()`로 정의
+- RequestDto 의 경우 서비스로직에서 Dto 객체를 받기 때문에 인스턴스 메서드 허용 (파라미터를 받지 않기 위해서)
+- 나머지는 최대한 정적 팩토리 메서드 사용 권장
 
 ```java
-public record PostDto(String title, String content) {
-    public static PostDto toDto(Post post) {
-        return new PostDto(post.getTitle(), post.getContent());
+public record PostRequestDto(String title, String content) {
+    public Post toEntity() {
+        return Post.createPost(this.title, this.content);
     }
 }
+```
+```java
+public record PostResponseDto(String title, String content) {
+    public static Post toDto(Post post) {
+        return new PostResponseDto.toDto(post.getTitle, post.getContent);
+    }
+}
+
 ```
 
 <br>
