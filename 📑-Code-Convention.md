@@ -71,6 +71,35 @@ public class Post {
 
 <br>
 
+## ✅ Entity 필드 타입: Primitive vs Wrapper
+- null 허용 필드 → Wrapper 사용
+- 식별자(@Id) → 반드시 Wrapper 사용
+- null 불가한 기본 필드 → primitive 사용
+
+```java
+@Entity
+public class Product {
+
+    // ID는 래퍼 클래스
+    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    // ex. 수량은 null이 될 일이 없으므로 primitive
+    private int stockQuantity;
+
+    // ex. 기본 상태는 false → primitive
+    private boolean isAvailable;
+
+    // ex. 별도로 설정되지 않으면 null 가능 → 래퍼 클래스
+    private Integer reviewScore;
+
+    // ex. soft delete용 → null 허용 → 래퍼
+    private Boolean isDeleted;
+}
+```
+
+<br>
+
 ## ✅ DTO 설계
 
 ### DTO 는 `record` 사용
