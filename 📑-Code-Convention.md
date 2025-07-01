@@ -204,4 +204,12 @@ public List<PostDto> getAllPosts() {
 }
 ```
 
+### return 키워드만 있는 경우 줄바꿈 ❌
+
+```java
+public PostDto getPost(Long id) {
+    return postRepository.findById(id);
+}
+```
+
 <br>
