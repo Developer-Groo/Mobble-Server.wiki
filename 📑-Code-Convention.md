@@ -75,7 +75,7 @@ public class Post {
 
 ### DTO 는 `record` 사용
 - DTO는 `record`를 기본 구조로 사용하며, 생성은 `toDto()`, `toEntity()`로 정의
-- 리소스를 생성하는 RequestDto 의 경우 서비스로직에서 Dto 객체를 받기 때문에 인스턴스 메서드 권장 
+- 리소스를 생성하는 RequestDto 의 경우 서비스로직에서 Dto 객체를 받기 때문에 인스턴스 메서드 권장     
   (Dto 내부의 데이터를 기반으로 도메인 생성)
 - 나머지는 최대한 정적 팩토리 메서드 사용 권장
 
