@@ -1,5 +1,24 @@
 > **이 문서는 일관된 코드 스타일을 유지하기 위해 작성되었습니다. 모든 팀원은 아래 규칙을 따라 개발해주세요.**
 
+## ✅ Build System
+- **Build Tool:** Gradle
+<img width="300" src="https://github.com/user-attachments/assets/7586d062-d751-4a13-9e6e-62ed1351ea6a" />
+
+<br>
+
+## ✅ Code Style
+- **Code Style:** Default IDE Style 사용
+<img width="300" src="https://github.com/user-attachments/assets/a8a301bd-1664-4993-b391-61107ae0ce7b" />
+
+- 코드 포멧팅은 단축키 사용
+    - **Mac:** ⌘ + Option + L
+    - **Window:** Ctrl + Alt + L
+- 커밋 전 반드시 코드 포맷팅을 적용
+- 불필요한 import 제거 (Optimize Imports)
+- Pull Request 시점에서 코드 스타일 검토
+
+<br>
+
 ## ✅ 생성자
 
 ### `@RequiredArgsConstructor` 사용
