@@ -210,6 +210,21 @@ public PostDto toDto(String title, String content, String writer) {
 
 <br>
 
+### 컨트롤러 메서드 줄바꿈 기준
+- 컨트롤러 메서드의 경우 대부분 파라미터에 어노테이션을 사용하기 때문에 파라미터 갯수에 상관없이 **무조건 줄바꿈**
+
+```java
+@GetMapping("/{article-id}/comments")
+    public ResponseEntity<List<CommentListResponseDto>> getCommentList(
+            @PathVariable("article-id") @Positive Long articleId
+    ) {
+        return ResponseEntity.status(HttpStatus.OK)
+                .body(commentService.getCommentListByArticle(articleId));
+    }
+``` 
+
+<br>
+
 ## ✅ return 키워드 위치
 
 ### return 키워드는 한 줄 띄우고 작성
