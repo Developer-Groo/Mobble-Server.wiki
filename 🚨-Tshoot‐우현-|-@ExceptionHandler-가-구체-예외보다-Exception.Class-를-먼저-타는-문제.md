@@ -1,4 +1,3 @@
-# 🔧 @ExceptionHandler 가 구체 예외보다 Exception.Class 를 먼저 타는 문제
 작성일: 2025-07-05  
 관련 서비스/영역: Spring Boot, 예외 처리, Bean Lifecycle
 
