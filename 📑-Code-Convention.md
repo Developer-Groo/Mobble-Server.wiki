@@ -148,7 +148,7 @@ public record PostResponseDto(String title, String content) {
 ## ✅ 컨트롤러 응답 방식
 
 ### `ResponseEntity.status()` 사용
-- `ResponseEntity.ok()` 대신 **명시적으로 status(HttpStatus.XXX)**를 사용
+- `ResponseEntity.ok()` 대신 **명시적으로 status(HttpStatus.XXX)** 를 사용
 - `.body()`는 줄바꿈하여 가독성 확보
 
 ```java
