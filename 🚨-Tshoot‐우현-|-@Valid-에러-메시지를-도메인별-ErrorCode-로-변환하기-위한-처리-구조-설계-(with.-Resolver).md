@@ -112,6 +112,5 @@ public class ValidationErrorCodeResolver {
 
 ## 📂 관련 링크
 - [PR #32 - feat: Comment 도메인 ErrorCode 및 Validation 에러 처리 구조 설계 및 적용](https://github.com/Developer-Groo/Mobble-Server/pull/32)
-- [참고한 외부 문서 또는 블로그](https://example.com)
 
 <br>
