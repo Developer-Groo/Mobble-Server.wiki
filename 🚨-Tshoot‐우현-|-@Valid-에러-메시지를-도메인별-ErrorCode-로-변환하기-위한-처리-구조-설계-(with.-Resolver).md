@@ -20,12 +20,13 @@
 ## ⚠️ 에러 메시지 / 로그(Optional)
 ~~~json
 {
-  "timestamp": "2025-07-06T12:24:32.145+09:00",
-  "message": "필드 검증에 실패했습니다.",
-  "code": "BAD_REQUEST",
-  "errors": {
-    "content": "댓글 내용을 입력해주세요."
-  }
+    "timestamp": "2025-07-07T00:00:26.005758+09:00",
+    "message": "필드 검증에 실패했습니다.",
+    "status": 400,
+    "code": "BAD_REQUEST",
+    "errors": {
+        "content": "댓글 내용을 입력해주세요."
+    }
 }
 ~~~
 
