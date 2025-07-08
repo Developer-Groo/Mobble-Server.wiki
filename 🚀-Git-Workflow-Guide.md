@@ -39,7 +39,8 @@
 - 새 기능은 반드시 `develop` 브랜치에서 파생
 - 구현 완료 후 PR 생성 대상은 `develop` 브랜치
 
-☑️ 리팩토링 브랜치 (refactor/*)
+### ☑️ 리팩토링 브랜치 (refactor/*)
+
 - 사용 예: refactor/service-layer, refactor/member-domain, refactor/repository-cleanup
 - 기능 변경 없이 내부 코드 구조를 개선할 때 사용 (예: 메서드 분리, 책임 분리, 네이밍 개선, 의존성 정리, 불필요한 로직 제거 등)
 - develop 브랜치에서 파생하여 작업
