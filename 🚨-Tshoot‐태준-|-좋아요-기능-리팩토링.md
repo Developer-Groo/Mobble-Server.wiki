@@ -22,7 +22,7 @@
 | B. 전략 패턴(LikeStrategy + Dispatcher) 도입 | 도메인별 처리 로직을 전략으로 분리하여 유연하게 확장 가능 | 구조가 복잡해지고 초기 설계 비용 증가 |
 | C. 단일 테이블 + LikeType으로 통합 | 테이블 수 감소, 코드 단순화 | 데이터 정합성 및 쿼리 복잡도 증가 가능
 
-~~~ bash
+~~~ java
 # A 방식 사용 예시
 public abstract class AbstractLikeService<T, E> implements LikeStrategy {
 
@@ -74,7 +74,7 @@ public class ArticleLikeService extends AbstractLikeService<Article, ArticleLike
 
 ~~~
 
-~~~ bash
+~~~ java
 # B 방식 사용 예시
 
 public interface LikeStrategy {
