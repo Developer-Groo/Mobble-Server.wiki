@@ -57,5 +57,5 @@ member.increaseTokenVersion(); // 기존 모든 AccessToken 무효화
 <br>
 
 ## 📂 관련 링크
-- issue #5
-- PR #85
+- [[Feature] 소셜로그인/회원가입 기능 구현](https://github.com/Developer-Groo/Mobble-Server/issues/5)
+- [Feature/login social](https://github.com/Developer-Groo/Mobble-Server/pull/85)
