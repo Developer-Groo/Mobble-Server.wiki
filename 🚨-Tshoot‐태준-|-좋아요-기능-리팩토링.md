@@ -120,4 +120,5 @@ public class LikeDispatcherService {
 <br>
 
 ## 📂 관련 링크
-- close #88
+- [Issue - [Refactor] 좋아요 리팩토링](https://github.com/Developer-Groo/Mobble-Server/issues/88)
+- [PR - Refactor/like refactor](https://github.com/Developer-Groo/Mobble-Server/pull/97)
