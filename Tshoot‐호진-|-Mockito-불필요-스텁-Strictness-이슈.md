@@ -56,6 +56,7 @@ lenient().when(mockClubMember.getClubMemberRole()).thenReturn(ClubMemberRole.LEA
 
 ## 📂 관련 링크
 - [Issue - [Test] Article Service Test](https://github.com/Developer-Groo/Mobble-Server/issues/103)
-- [참고한 외부 문서 또는 블로그](https://example.com)
+- [Mockito Javadoc: UnnecessaryStubbingException](https://www.javadoc.io/doc/org.mockito/mockito-core/2.6.5/org/mockito/exceptions/misusing/UnnecessaryStubbingException.html)
+- [Mockito Javadoc: Mockito.lenient(..) API(5.x Javadoc).](https://javadoc.io/doc/org.mockito/mockito-core/5.0.0/org/mockito/Mockito.html)
 
 <br>
