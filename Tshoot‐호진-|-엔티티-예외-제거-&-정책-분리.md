@@ -28,8 +28,6 @@ because the return value of "ClubMember.getMember()" is null
 <br>
 
 ## ✅ 해결 방안
-
-예:
 | 해결 방법 | 장점 | 단점 |
 |-----------|------|------|
 | A. 엔티티에서 바로 예외 throw 유지 | 호출부 단순 | 정책 변화 대응 어려움, 테스트 취약, 결합도↑ |
@@ -81,13 +79,13 @@ public void deleteArticle(Long articleId, Long memberId) {
 - 정책 변경(역할 추가, 조건 변화)에 서비스만 수정하면 되고, 테스트도 불리언 스텁만으로 간결해짐.
 
 <br>
-
+<!--
 ## 🚨 후속 조치(Optional)
 - ClubMember에 isLeader, canPost 표준화, 엔티티 내부에서 예외를 던지는 메서드 제거.
 - 서비스의 정책 분기를 private 메서드(예: assertDeletableBy(...))로 모아 재사용.
 - 테스트 가이드 업데이트: “권한 검증은 boolean + 서비스 throw 패턴”.
 
-<br>
+<br> -->
 
 
 ## 📂 관련 링크
