@@ -22,6 +22,8 @@
 
 - [25.08.25] - [🚨 Tshoot‐호진 | 엔티티 예외 제거 & 정책 분리](https://github.com/Developer-Groo/Mobble-Server/wiki/%F0%9F%9A%A8-Tshoot%E2%80%90%ED%98%B8%EC%A7%84-%7C-%EC%97%94%ED%8B%B0%ED%8B%B0-%EC%98%88%EC%99%B8-%EC%A0%9C%EA%B1%B0-&-%EC%A0%95%EC%B1%85-%EB%B6%84%EB%A6%AC)
 
+- [25.08.26] - [🚨 Tshoot‐우현 | CI 빌드 테스트 단계 분리 및 캐시 최적화](https://github.com/Developer-Groo/Mobble-Server/wiki/%F0%9F%9A%A8-Tshoot%E2%80%90%EC%9A%B0%ED%98%84-%7C-CI-%EB%B9%8C%EB%93%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8B%A8%EA%B3%84-%EB%B6%84%EB%A6%AC-%EB%B0%8F-%EC%BA%90%EC%8B%9C-%EC%B5%9C%EC%A0%81%ED%99%94)
+
 <br>
 
 ### Technology Decision
