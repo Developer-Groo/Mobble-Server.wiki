@@ -7,8 +7,13 @@
 - 테스트 실행 시 `UnnecessaryStubbingException` 발생
 - 불필요(사용되지 않는) 스텁이 남아 있을 때 Mockito가 실패 처리
 
-예:  
-“Following stubbings are unnecessary … remove unnecessary stubbings or use 'lenient' strictness.”
+<br>
+
+## ⚠️ 에러 메시지 / 로그(Optional)
+
+```bash
+Following stubbings are unnecessary … remove unnecessary stubbings or use 'lenient' strictness.
+```
 
 <br>
 
