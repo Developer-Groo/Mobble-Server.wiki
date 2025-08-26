@@ -20,7 +20,7 @@
 <br>
 
 ## ⚠️ 에러 메시지 / 로그(Optional)
-```text
+```bash
 java.lang.NullPointerException: Cannot invoke "Member.getId()" 
 because the return value of "ClubMember.getMember()" is null
 ```
