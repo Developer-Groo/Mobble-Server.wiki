@@ -7,7 +7,7 @@
 - 기존에는 `ClubMember`(또는 `Article`) **엔티티 내부에서** 권한 위반 시 즉시 `DomainException`을 던졌음.
 - 정책 변경(리더는 타인 글 삭제 가능, 멤버는 불가 / NOTICE는 특정 역할만 가능 등)과 테스트 작성 시, **엔티티에서 예외를 바로 던지는 방식이 유연하지 않고 테스트도 취약**해짐.
 
-예:  
+
 `clubMember.assertCanPost(articleType)` 내부에서 예외 `throw` → 정책 분기(리더/멤버, 상황별 허용)가 늘수록 엔티티가 비대해지고 서비스/정책과 강결합.
 
 <br>
@@ -34,6 +34,8 @@ because the return value of "ClubMember.getMember()" is null
 | B. 엔티티는 불리언만 반환(canPost, isLeader) + 서비스에서 예외 처리 (채택) | 책임 분리(도메인은 사실 판단, 서비스는 정책 결정), 테스트 용이 | 서비스에 if/throw 분기 증가 |
 | C. Policy/Specification 패턴 도입 (정책 객체화) | SRP 강화, 테스트/재사용 용이 | 설계·구현 비용 증가 |
 | D. AOP/인터셉터로 권한 공통화 | 중복 제거 | 컨텍스트/인자 전달 복잡, 가시성 저하 |
+
+해결 : B안을 적용하여 문제 해결 ( 엔티티는 불리언만 반환(canPost, isLeader) + 서비스에서 예외 처리 )
 
 ``` java
 // Before: 엔티티에서 예외 던짐
